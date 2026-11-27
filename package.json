@@ -1,0 +1,18 @@
+{
+  "name": "skyops-airline-staff-coordination",
+  "version": "1.0.0",
+  "description": "SkyOps — Web-based Airline Staff Coordination System prototype",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx --yes serve . -l 5500"
+  },
+  "keywords": [
+    "airline",
+    "staff-coordination",
+    "crew-scheduling",
+    "html",
+    "css",
+    "javascript"
+  ],
+  "license": "MIT"
+}
